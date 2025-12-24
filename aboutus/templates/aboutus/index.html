@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gurukulam Devprayag</title>
+</head>
+<body>
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="..." class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">हमारा उद्देश्य</h5>
+        <p class="card-text">पतंजलि गुरुकुलम्, भारत के गौरव की पुनर्गाथा।</p>
+        <p class="card-text"><small class="text-body-secondary">छात्र है राष्ट्र निर्माता, अध्यापक है युग निर्माता।</small></p>
+        {% load static %}
+        <a href="{%static 'aboutus/aboutus.txt' %}">Read More about our mission</a>
+        <a href="{%static 'aboutus/swamiji.png' %}"><img src="{%static 'aboutus/swamiji.png' %}", alt="..."></a>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
